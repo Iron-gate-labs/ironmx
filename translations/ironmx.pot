@@ -1,0 +1,334 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: IronMX 0.12.0-alpha.5\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "&Help"
+msgstr ""
+
+msgid "&View"
+msgstr ""
+
+msgid "About IronMX"
+msgstr ""
+
+msgid "Add"
+msgstr ""
+
+msgid "Add folder"
+msgstr ""
+
+msgid "Approve WPN upload"
+msgstr ""
+
+msgid "Approve one upload"
+msgstr ""
+
+msgid "Auto Request Matching Sources"
+msgstr ""
+
+msgid "Browse peer"
+msgstr ""
+
+msgid "Browse user"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Chat"
+msgstr ""
+
+msgid "Check presence"
+msgstr ""
+
+msgid "Checking"
+msgstr ""
+
+msgid "Close conversation"
+msgstr ""
+
+msgid "Close search"
+msgstr ""
+
+msgid "Connect"
+msgstr ""
+
+msgid "Connected through the loopback secondary"
+msgstr ""
+
+msgid "Decline upload"
+msgstr ""
+
+msgid "Disconnect"
+msgstr ""
+
+msgid "Edit"
+msgstr ""
+
+msgid "Export WSX"
+msgstr ""
+
+msgid "Favourites"
+msgstr ""
+
+msgid "Filters"
+msgstr ""
+
+msgid "Find sources"
+msgstr ""
+
+msgid "GPL-3.0-or-later. WinMX protocol components include work by Ranma and String. See the installed LICENSE and THIRD_PARTY.md for notices and source attribution."
+msgstr ""
+
+msgid "Getting Started"
+msgstr ""
+
+msgid "Getting Started\tF1"
+msgstr ""
+
+msgid "Hotlist"
+msgstr ""
+
+msgid "Import WSX"
+msgstr ""
+
+msgid "Internal alpha from Iron Gate Labs. WPN secondary is qualified only on loopback. Original WinMX and independent-primary interoperability remain unverified."
+msgstr ""
+
+msgid "IronMX starts offline. Use Servers for OpenNap or Networks for a WPN loopback peer. Allow the legacy transport before connecting.\n\nShared folders stay local until you publish. Choose folders in Shared Library. The Chat and Transfers workspaces provide native WinMX tools."
+msgstr ""
+
+msgid "Join"
+msgstr ""
+
+msgid "Join room"
+msgstr ""
+
+msgid "Leave"
+msgstr ""
+
+msgid "Limits"
+msgstr ""
+
+msgid "List channels"
+msgstr ""
+
+msgid "List rooms"
+msgstr ""
+
+msgid "Me: "
+msgstr ""
+
+msgid "Moderate"
+msgstr ""
+
+msgid "Networks"
+msgstr ""
+
+msgid "Offline view"
+msgstr ""
+
+msgid "Pause"
+msgstr ""
+
+msgid "Primary receipt: "
+msgstr ""
+
+msgid "Private message"
+msgstr ""
+
+msgid "Publish direct"
+msgstr ""
+
+msgid "Publish push-only"
+msgstr ""
+
+msgid "Publish shared files"
+msgstr ""
+
+msgid "Publish this file and configure a loopback data port before approving an upload."
+msgstr ""
+
+msgid "Push / Retry"
+msgstr ""
+
+msgid "Queue download"
+msgstr ""
+
+msgid "Reconnect"
+msgstr ""
+
+msgid "Refresh"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+msgid "Rename"
+msgstr ""
+
+msgid "Responded this session"
+msgstr ""
+
+msgid "Retry dropped connections"
+msgstr ""
+
+msgid "Review redirect"
+msgstr ""
+
+msgid "Save WPN profile"
+msgstr ""
+
+msgid "Scan For Media"
+msgstr ""
+
+msgid "Search"
+msgstr ""
+
+msgid "Send"
+msgstr ""
+
+msgid "Send this published file once to the selected loopback requester?"
+msgstr ""
+
+msgid "Servers"
+msgstr ""
+
+msgid "Session only"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Shared Library"
+msgstr ""
+
+msgid "Show users"
+msgstr ""
+
+msgid "Start / Retry"
+msgstr ""
+
+msgid "Stop host"
+msgstr ""
+
+msgid "Topic / MOTD"
+msgstr ""
+
+msgid "Transfers"
+msgstr ""
+
+msgid "Unavailable"
+msgstr ""
+
+msgid "Unpublish"
+msgstr ""
+
+msgid "Private messages"
+msgstr ""
+
+msgid "Private messages are connected. This connection is not encrypted."
+msgstr ""
+
+msgid "Room directory"
+msgstr ""
+
+msgid "WPN private conversations"
+msgstr ""
+
+msgid "Private messages are offline"
+msgstr ""
+
+msgid "WPN upload"
+msgstr ""
+
+msgid "Watch peer"
+msgstr ""
+
+msgid "Search WinMX\tF6"
+msgstr ""
+
+msgid "Private messages\tF7"
+msgstr ""
+
+msgid "%zu saved IPv4 intervals. Updates use a local file."
+msgstr ""
+
+msgid "An OpenNap TCP check is already running."
+msgstr ""
+
+msgid "Automatic source search interval"
+msgstr ""
+
+msgid "Ban %s from the hosted room?"
+msgstr ""
+
+msgid "Ban"
+msgstr ""
+
+msgid "Blocklist…"
+msgstr ""
+
+msgid "Cancel this upload"
+msgstr ""
+
+msgid "Check OpenNap TCP availability"
+msgstr ""
+
+msgid "Check TCP"
+msgstr ""
+
+msgid "Check watched peers periodically"
+msgstr ""
+
+msgid "Checking TCP at "
+msgstr ""
+
+msgid "Clear saved list"
+msgstr ""
+
+msgid "Confirm room ban"
+msgstr ""
+
+msgid "Import or replace local IPv4 list"
+msgstr ""
+
+msgid "Kick"
+msgstr ""
+
+msgid "Move earlier"
+msgstr ""
+
+msgid "Move later"
+msgstr ""
+
+msgid "Mute"
+msgstr ""
+
+msgid "Open one TCP connection to %s without sending login or file information?"
+msgstr ""
+
+msgid "Responded to Whois"
+msgstr ""
+
+msgid "Select a saved OpenNap server first."
+msgstr ""
+
+msgid "Select an IPv4 blocklist"
+msgstr ""
+
+msgid "Text files (*.txt)|*.txt|All files|*"
+msgstr ""
+
+msgid "The hosted room or selected guest is unavailable."
+msgstr ""
+
+msgid "Unmute"
+msgstr ""
+
+msgid "WPN blocklist"
+msgstr ""
+
+msgid "Whois unavailable"
+msgstr ""

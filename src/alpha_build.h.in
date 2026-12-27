@@ -1,0 +1,6 @@
+#pragma once
+
+namespace ironmx::build {
+inline constexpr char release[] = "@IRONMX_RELEASE@";
+inline constexpr char iconSvg[] = R"icon(@IRONMX_ICON_SVG@)icon";
+}

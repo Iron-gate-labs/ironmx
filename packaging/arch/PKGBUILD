@@ -1,0 +1,33 @@
+# Maintainer: Iron Gate Labs
+pkgname=ironmx
+pkgver=0.14.0alpha7
+pkgrel=2
+pkgdesc='Native WinMX Peer Network and OpenNap file sharing and chat'
+arch=('x86_64')
+url='https://github.com/Iron-gate-labs/ironmx'
+license=('GPL-3.0-or-later')
+depends=('glibc' 'libgcc' 'libstdc++' 'sqlite' 'libcrypto.so' 'miniupnpc'
+         'curl' 'ca-certificates' 'gtk3' 'wxwidgets-gtk3>=3.4' 'wxwidgets-common>=3.4')
+makedepends=('asio' 'cmake>=3.27' 'openssl')
+checkdepends=('python')
+source=("$pkgname-$pkgver.tar.gz")
+# Generated locally from the reviewed IronMX source revision. Before publishing
+# this recipe with a fixed archive, replace SKIP with its SHA-256 checksum.
+sha256sums=('SKIP')
+
+build() {
+    # wxWidgets assertions include the source filename in the executable.
+    export CXXFLAGS="$CXXFLAGS -ffile-prefix-map=\"$srcdir\"=/usr/src/debug/$pkgname"
+    cmake --fresh -S "$srcdir/$pkgname-$pkgver" -B "$srcdir/build" \
+        -DCMAKE_BUILD_TYPE=None -DCMAKE_INSTALL_PREFIX=/usr \
+        -DBUILD_TESTING=ON -DIRONMX_BUILD_DESKTOP=ON
+    cmake --build "$srcdir/build"
+}
+
+check() {
+    ctest --test-dir "$srcdir/build" --output-on-failure
+}
+
+package() {
+    DESTDIR="$pkgdir" cmake --install "$srcdir/build"
+}

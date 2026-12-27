@@ -1,0 +1,4 @@
+#pragma once
+namespace ironmx {
+inline constexpr char bundledWsx[] = R"IRONMX(@IRONMX_DIRECTORY@)IRONMX";
+}

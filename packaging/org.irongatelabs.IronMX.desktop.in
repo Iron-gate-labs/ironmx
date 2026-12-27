@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=IronMX
+Comment=Native WinMX and OpenNap client
+Exec=@IRONMX_LAUNCH@
+TryExec=@IRONMX_LAUNCH@
+StartupWMClass=IronMX
+StartupNotify=true
+Icon=org.irongatelabs.IronMX
+Terminal=false
+Categories=Network;FileTransfer;P2P;
+Keywords=WinMX;OpenNap;Chat;Transfers;
