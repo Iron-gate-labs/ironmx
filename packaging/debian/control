@@ -1,0 +1,36 @@
+Source: ironmx
+Section: net
+Priority: optional
+Maintainer: Iron Gate Labs <irongate11@protonmail.com>
+Build-Depends: debhelper-compat (= 13),
+               cmake (>= 3.27),
+               libasio-dev,
+               libcurl4-openssl-dev,
+               libminiupnpc-dev,
+               libsqlite3-dev (>= 3.24),
+               libssl-dev (>= 3.0),
+               libwxgtk3.2-dev,
+               pkgconf,
+               iproute2 <!nocheck>,
+               python3 <!nocheck>
+Standards-Version: 4.6.2
+Homepage: https://irongatelabs.net/projects/ironmx/
+Vcs-Browser: https://github.com/Iron-gate-labs/ironmx
+Vcs-Git: https://github.com/Iron-gate-labs/ironmx.git
+Rules-Requires-Root: no
+
+Package: ironmx
+Architecture: amd64
+Depends: ca-certificates, ${shlibs:Depends}, ${misc:Depends}
+Description: native client for the WinMX Peer Network, OpenNap and SlavaNap
+ IronMX is a native Linux client for the WinMX Peer Network (as a secondary
+ user, with an experimental primary connection), OpenNap and SlavaNap. Its
+ windows and way of working follow WinMX 3.53. It searches, browses, transfers
+ files with resume and several sources, and joins chat rooms.
+ .
+ This package contains the wxWidgets desktop program (ironmx) and the
+ headless program (ironmx-headless). A new profile starts offline. The
+ networks offer no real privacy: other users can see your network address and
+ what you search for.
+ .
+ This is an alpha release for testers.

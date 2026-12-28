@@ -1,0 +1,6 @@
+ironmx (0.14.0~alpha7-1) unstable; urgency=medium
+
+  * Debian packaging of IronMX 0.14.0-alpha.7, built from the published
+    source archive (tag v0.14.0-alpha.7).
+
+ -- Iron Gate Labs <irongate11@protonmail.com>  Sun, 27 Dec 2026 23:18:39 +0000

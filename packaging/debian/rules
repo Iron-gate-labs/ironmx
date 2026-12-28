@@ -1,0 +1,27 @@
+#!/usr/bin/make -f
+# IronMX Debian packaging. Builds the published source unchanged, against the
+# distribution's own libraries, and runs the upstream test suite.
+
+include /usr/share/dpkg/architecture.mk
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+export DEB_CXXFLAGS_MAINT_APPEND = -Wall
+
+%:
+	dh $@ --buildsystem=cmake
+
+override_dh_auto_configure:
+	dh_auto_configure -- \
+		-DCMAKE_BUILD_TYPE=None \
+		-DCMAKE_INSTALL_DOCDIR=share/doc/ironmx \
+		-DBUILD_TESTING=$(if $(filter nocheck,$(DEB_BUILD_OPTIONS)),OFF,ON) \
+		-DIRONMX_BUILD_DESKTOP=ON
+
+override_dh_auto_test:
+ifeq (,$(filter nocheck,$(DEB_BUILD_OPTIONS)))
+	cd obj-$(DEB_HOST_GNU_TYPE) && ctest --output-on-failure --timeout 900
+endif
+
+# The GPL text is in /usr/share/common-licenses; debian/copyright points to it.
+execute_after_dh_auto_install:
+	rm -f debian/ironmx/usr/share/doc/ironmx/LICENSE

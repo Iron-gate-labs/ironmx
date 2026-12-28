@@ -1,0 +1,32 @@
+.TH IRONMX-HEADLESS 1 "December 2026" "IronMX 0.14.0-alpha.7" "User Commands"
+.SH NAME
+ironmx-headless \- IronMX without a desktop: profile, shares and test tools
+.SH SYNOPSIS
+.B ironmx\-headless
+.B \-\-version
+.br
+.B ironmx\-headless
+.B \-\-help
+.br
+.B ironmx\-headless \-\-state\-dir
+.I PATH COMMAND
+.RI [ ARGUMENTS ...]
+.SH DESCRIPTION
+.B ironmx\-headless
+reads and changes an IronMX profile without the desktop program, indexes shared
+folders, and runs IronMX's network and test tools from a terminal.
+.B \-\-help
+lists every command.
+.SH EXAMPLES
+.TP
+.B ironmx\-headless \-\-state\-dir ~/.IronMX status
+Show the profile's network state and appearance.
+.TP
+.B ironmx\-headless \-\-state\-dir ~/.IronMX index\-shares
+Index the shared folders.
+.SH NOTES
+Commands that connect to a network ask for
+.B \-\-allow\-unencrypted
+because those networks are not encrypted.
+.SH SEE ALSO
+.BR ironmx (1)

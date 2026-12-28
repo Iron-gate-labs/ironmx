@@ -1,0 +1,43 @@
+.TH IRONMX 1 "December 2026" "IronMX 0.14.0-alpha.7" "User Commands"
+.SH NAME
+ironmx \- native client for the WinMX Peer Network, OpenNap and SlavaNap
+.SH SYNOPSIS
+.B ironmx
+.RB [ \-\-profile\-dir
+.IR FOLDER ]
+.RB [ \-\-test\-network
+.IR FILE ]
+.SH DESCRIPTION
+.B ironmx
+is the desktop program of IronMX, a native Linux client for the WinMX Peer
+Network, OpenNap and SlavaNap. Its windows and way of working follow WinMX 3.53.
+.PP
+A new profile opens the Setup Wizard and starts offline: nothing is shared until
+you add a folder, and nothing is contacted until you connect.
+.PP
+The networks offer no real privacy. OpenNap is not encrypted, and the WinMX
+network's old scrambling is not modern encryption: other users and servers can
+see your network address and what you search for.
+.SH OPTIONS
+.TP
+.BI \-\-profile\-dir " FOLDER"
+Use
+.I FOLDER
+as the profile instead of
+.IR ~/.IronMX .
+.TP
+.BI \-\-test\-network " FILE"
+Join a closed test network described by
+.IR FILE ;
+needs
+.BR \-\-profile\-dir .
+.SH FILES
+.TP
+.I ~/.IronMX
+The profile: settings, servers, the share index and transfers. Removing or
+upgrading the package never changes it.
+.SH SEE ALSO
+.BR ironmx\-headless (1),
+/usr/share/doc/ironmx/README.md,
+/usr/share/doc/ironmx/internal\-alpha.md,
+https://irongatelabs.net/projects/ironmx/
